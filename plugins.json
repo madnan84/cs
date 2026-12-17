@@ -1,27 +1,6 @@
 [
-   {
-        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/4KHDHub.png",
-        "fileHash": "sha256-e5265e4f73a66e1654513f2880634b692465548b6d1293b6fbc7abd93ed1a13f",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
-        "fileSize": 50117,
-        "status": 1,
-        "language": "en",
-        "authors": [
-            "Kotlinsyd"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
-        "version": 2,
-        "internalName": "4KHDHub",
-        "description": "The 4KHDHub source only, powered by the PlavioHD addon.",
-        "url": "https://raw.githubusercontent.com/kripmid/cloudstream/builds/4KHDHub.cs3",
-        "name": "4KHDHub"
-    },
     {
-        "url": "https://raw.githubusercontent.com/kripmid/LK21/builds/LayarKacaProvider.cs3",
+        "url": "https://raw.githubusercontent.com/madnan84/builds/LayarKacaProvider.cs3",
         "status": 1,
         "version": 17,
         "name": "LayarKacaProvider",
@@ -30,7 +9,7 @@
             "aldry84"
         ],
         "fileSize": 113233,
-        "repositoryUrl": "https://github.com/kripmid/LK21",
+        "repositoryUrl": "https://github.com/madnan84",
         "language": "id",
         "tvTypes": [
             "AsianDrama",
@@ -45,7 +24,7 @@
         "iconUrl": "https://www.google.com/s2/favicons?domain=https://moviebox01.com&sz=%size%",
         "fileHash": "sha256-c3a9dda6deca3a74129b0a92639873807b73e57eac6b9c8766fdcafdadbc9995",
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/kripmid/MovieBox",
+        "repositoryUrl": "https://github.com/madnan84",
         "fileSize": 38763,
         "status": 1,
         "language": "id",
@@ -59,7 +38,7 @@
         ],
         "version": 4,
         "internalName": "MovieBox",
-        "url": "https://raw.githubusercontent.com/kripmid/MovieBox/builds/MovieBox.cs3",
+        "url": "https://raw.githubusercontent.com/madnan84/builds/MovieBox.cs3",
         "name": "MovieBox"
     }
 ]
