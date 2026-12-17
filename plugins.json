@@ -1,0 +1,65 @@
+[
+   {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/4KHDHub.png",
+        "fileHash": "sha256-e5265e4f73a66e1654513f2880634b692465548b6d1293b6fbc7abd93ed1a13f",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/kotlinsyd/plaviohd",
+        "fileSize": 50117,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "4KHDHub",
+        "description": "The 4KHDHub source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/kripmid/cloudstream/builds/4KHDHub.cs3",
+        "name": "4KHDHub"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/kripmid/LK21/builds/LayarKacaProvider.cs3",
+        "status": 1,
+        "version": 17,
+        "name": "LayarKacaProvider",
+        "internalName": "LayarKacaProvider",
+        "authors": [
+            "aldry84"
+        ],
+        "fileSize": 113233,
+        "repositoryUrl": "https://github.com/kripmid/LK21",
+        "language": "id",
+        "tvTypes": [
+            "AsianDrama",
+            "TvSeries",
+            "Movie"
+        ],
+        "iconUrl": "https://assets.lk21.party/favicons/apple-icon-144x144.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-09b7e19a91404d15327bf960a7c787aa65913b7cbd754df933c8dda6e2f0b061"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=https://moviebox01.com&sz=%size%",
+        "fileHash": "sha256-c3a9dda6deca3a74129b0a92639873807b73e57eac6b9c8766fdcafdadbc9995",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/kripmid/MovieBox",
+        "fileSize": 38763,
+        "status": 1,
+        "language": "id",
+        "authors": [
+            "ExtremeBoy"
+        ],
+        "tvTypes": [
+            "Anime",
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 4,
+        "internalName": "MovieBox",
+        "url": "https://raw.githubusercontent.com/kripmid/MovieBox/builds/MovieBox.cs3",
+        "name": "MovieBox"
+    }
+]
