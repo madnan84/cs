@@ -1,6 +1,6 @@
 [
     {
-        "url": "https://raw.githubusercontent.com/madnan84/builds/LayarKacaProvider.cs3",
+        "url": "https://raw.githubusercontent.com/madnan84/cs/builds/LayarKacaProvider.cs3",
         "status": 1,
         "version": 17,
         "name": "LayarKacaProvider",
@@ -9,7 +9,7 @@
             "aldry84"
         ],
         "fileSize": 113233,
-        "repositoryUrl": "https://github.com/madnan84",
+        "repositoryUrl": "https://github.com/madnan84/cs",
         "language": "id",
         "tvTypes": [
             "AsianDrama",
@@ -24,7 +24,7 @@
         "iconUrl": "https://www.google.com/s2/favicons?domain=https://moviebox01.com&sz=%size%",
         "fileHash": "sha256-c3a9dda6deca3a74129b0a92639873807b73e57eac6b9c8766fdcafdadbc9995",
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/madnan84",
+        "repositoryUrl": "https://github.com/madnan84/cs",
         "fileSize": 38763,
         "status": 1,
         "language": "id",
@@ -38,7 +38,7 @@
         ],
         "version": 4,
         "internalName": "MovieBox",
-        "url": "https://raw.githubusercontent.com/madnan84/builds/MovieBox.cs3",
+        "url": "https://raw.githubusercontent.com/madnan84/cs/builds/MovieBox.cs3",
         "name": "MovieBox"
     }
 ]
