@@ -1,8 +1,8 @@
 {
-  "name": "LAYARKACA21",
-  "description": "LK21 CloudStream Repository",
+  "name": "KRIPMID",
+  "description": "LK21 & MovieBox CloudStream Repository",
   "manifestVersion": 1,
   "pluginLists": [
-    "https://raw.githubusercontent.com/kripmid/LK21/builds/plugins.json"
+    "https://raw.githubusercontent.com/madnan84/cs/builds/plugins.json"
   ]
 }
