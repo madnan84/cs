@@ -1,0 +1,8 @@
+{
+  "name": "LAYARKACA21",
+  "description": "LK21 CloudStream Repository",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/kripmid/LK21/builds/plugins.json"
+  ]
+}
