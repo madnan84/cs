@@ -1,6 +1,6 @@
 {
-  "name": "KRIPMID",
-  "description": "LK21 & MovieBox CloudStream Repository",
+  "name": "MADNAN",
+  "description": "CloudStream Repository",
   "manifestVersion": 1,
   "pluginLists": [
     "https://raw.githubusercontent.com/madnan84/cs/builds/plugins.json"
