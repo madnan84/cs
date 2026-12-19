@@ -2,13 +2,13 @@
     {
         "url": "https://raw.githubusercontent.com/madnan84/cs/builds/LayarKacaProvider.cs3",
         "status": 1,
-        "version": 15,
+        "version": 1,
         "name": "LayarKaca21",
         "internalName": "LayarKaca21",
         "authors": [
-            "aldry84"
+            "madnan"
         ],
-        "fileSize": 116010,
+        "fileSize": 120137,
         "repositoryUrl": "https://github.com/madnan84/cs",
         "language": "id",
         "tvTypes": [
@@ -18,7 +18,7 @@
         ],
         "iconUrl": "https://www.google.com/s2/favicons?domain=https://tv13.lk21official.cc&sz=%size%",
         "apiVersion": 1,
-        "fileHash": "sha256-63f9ab12ca8c8514747de5f09cd0f88da8cc9f234c0f998f2cb84f1fa7dfa989"
+        "fileHash": "sha256-109384fb4e13d8d10da0094e3d35929778135ae7ac15d53895f40a3b8b27bd91"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=https://moviebox01.com&sz=%size%",
