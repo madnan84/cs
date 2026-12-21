@@ -29,14 +29,14 @@
         "status": 1,
         "language": "id",
         "authors": [
-            "ExtremeBoy"
+            "madnan"
         ],
         "tvTypes": [
             "Anime",
             "Movie",
             "TvSeries"
         ],
-        "version": 4,
+        "version": 1,
         "internalName": "MovieBox",
         "url": "https://raw.githubusercontent.com/madnan84/cs/builds/MovieBox.cs3",
         "name": "MovieBox"
