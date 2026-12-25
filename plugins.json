@@ -1,24 +1,23 @@
 [
     {
-        "url": "https://raw.githubusercontent.com/madnan84/cs/builds/Layarkaca21.cs3",
+        "url": "https://raw.githubusercontent.com/madnan84/cs/builds/LK21.cs3",
         "status": 1,
         "version": 1,
-        "name": "Layarkaca21",
-        "internalName": "Layarkaca21",
+        "name": "LK21",
+        "internalName": "LK21",
         "authors": [
             "madnan"
         ],
-        "fileSize": 113750,
+        "fileSize": 42882,
         "repositoryUrl": "https://github.com/madnan84/cs",
         "language": "id",
         "tvTypes": [
-            "AsianDrama",
             "TvSeries",
             "Movie"
         ],
-        "iconUrl": "https://www.google.com/s2/favicons?domain=https://tv13.lk21official.cc&sz=%size%",
+        "iconUrl": "https://www.google.com/s2/favicons?domain=https://tv9.nontondrama.my&sz=%size%",
         "apiVersion": 1,
-        "fileHash": "sha256-ff8bda67e1d941b0bf0d44e060fbf12cc45de2bb75b800135ad48d32c637fede"
+        "fileHash": "sha256-0aae5f9b8ba3606b848488e7364b045c04bd75cd57eaf16fd978c073fb667a5b"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=https://moviebox01.com&sz=%size%",
