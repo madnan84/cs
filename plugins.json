@@ -1,42 +1,85 @@
 [
     {
+        "url": "https://raw.githubusercontent.com/madnan84/cs/builds/4KHDHub.cs3",
+        "status": 1,
+        "version": 40,
+        "name": "4KHDHub",
+        "internalName": "4KHDHub",
+        "authors": [
+            "madnan"
+        ],
+        "description": "High Quality Movies and TV Shows",
+        "fileSize": 66589,
+        "repositoryUrl": "https://github.com/madnan84/cs",
+        "language": "en",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=https://4khdhub.lol",
+        "apiVersion": 1,
+      
+    },
+    {
         "url": "https://raw.githubusercontent.com/madnan84/cs/builds/LK21.cs3",
         "status": 1,
-        "version": 1,
+        "version": 15,
         "name": "LK21",
         "internalName": "LK21",
         "authors": [
             "madnan"
         ],
-        "fileSize": 42882,
+        "description": "Nonton Film dan Series Streaming Download Movie",
+        "fileSize": 113750,
         "repositoryUrl": "https://github.com/madnan84/cs",
         "language": "id",
         "tvTypes": [
             "TvSeries",
             "Movie"
         ],
-        "iconUrl": "https://www.google.com/s2/favicons?domain=https://tv9.nontondrama.my&sz=%size%",
+        "iconUrl": "https://www.google.com/s2/favicons?domain=https://tv9.nontondrama.my",
         "apiVersion": 1,
-        "fileHash": "sha256-0aae5f9b8ba3606b848488e7364b045c04bd75cd57eaf16fd978c073fb667a5b"
-    },
+            },
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=https://moviebox01.com&sz=%size%",
+        "iconUrl": "https://www.google.com/s2/favicons?domain=https://moviebox01.com",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/madnan84/cs",
-        "fileSize": 21909,
+        "fileSize": 41862,
         "status": 1,
         "language": "id",
         "authors": [
             "madnan"
         ],
+        "description": "Watch Movies Free Online, Watch TV Series Online",
         "tvTypes": [
             "Anime",
             "Movie",
             "TvSeries"
         ],
-        "version": 2,
+        "version": 6,
         "internalName": "MovieBox",
         "url": "https://raw.githubusercontent.com/madnan84/cs/builds/MovieBox.cs3",
         "name": "MovieBox"
+    },
+{
+        "iconUrl": "https://www.google.com/s2/favicons?domain=https://youtube.com",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/madnan84/cs",
+        "fileSize": 22607,
+        "status": 1,
+        "language": "id",
+        "authors": [
+            "madnan"
+        ],
+        "description": "youtube.com",
+        "tvTypes": [
+            "Anime",
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 5,
+        "internalName": "YouTube",
+        "url": "https://raw.githubusercontent.com/madnan84/cs/builds/YouTube.cs3",
+        "name": "YouTube"
     }
 ]
