@@ -1,26 +1,5 @@
 [
     {
-        "url": "https://raw.githubusercontent.com/madnan84/cs/builds/4KHDHub.cs3",
-        "status": 1,
-        "version": 40,
-        "name": "4KHDHub",
-        "internalName": "4KHDHub",
-        "authors": [
-            "madnan"
-        ],
-        "description": "High Quality Movies and TV Shows",
-
-        "repositoryUrl": "https://github.com/madnan84/cs",
-        "language": "id",
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
-        "iconUrl": "https://www.google.com/s2/favicons?domain=https://4khdhub.lol",
-        "apiVersion": 1,
-      
-    },
-    {
         "url": "https://raw.githubusercontent.com/madnan84/cs/builds/LK21.cs3",
         "status": 1,
         "version": 15,
