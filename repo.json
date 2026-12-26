@@ -1,6 +1,7 @@
 {
   "name": "MADNAN",
   "description": "CloudStream Repository",
+  "iconUrl": "https://avatars.githubusercontent.com/u/370328980?v=4",
   "manifestVersion": 1,
   "pluginLists": [
     "https://raw.githubusercontent.com/madnan84/cs/builds/plugins.json"
