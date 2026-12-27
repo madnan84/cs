@@ -72,9 +72,7 @@
         ],
         "description": "youtube.com",
         "tvTypes": [
-            "Anime",
-            "Movie",
-            "TvSeries"
+            "Others"
         ],
         "version": 5,
         "internalName": "YouTube",
